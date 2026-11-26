@@ -29,8 +29,10 @@ Autíčko
 
 * [Kitronik :move motor](https://github.com/KitronikLtd/pxt-kitronik-move-motor)
 * [Waweshark Joystick](https://github.com/waveshare/JoyStick)
-* Vysílač - [jednoduchý](move-motor-vysilac.jpg), [komplexní](move-motor-vysilac2.jpg), [spojitý](move-motor-vysilac-joystick.jpg), [spojitý-kód](https://github.com/ldoktor/microbit-waveshark-joystick-rc-transmitter), [spojitý s kalibrací](move-motor-vysilac-joystick2.jpg)
-* Přijímač - [jednoduchý](move-motor-prijimac.jpg), [kompletní](move-motor-prijimac2.jpg), [kompletní-kód](https://github.com/ldoktor/microbit-move-basic-receiver)
+* Vysílač 2 motory - [jednoduchý](move-motor-vysilac.jpg), [komplexní](move-motor-vysilac2.jpg), [spojitý](move-motor-vysilac-joystick.jpg), [spojitý-kód](https://github.com/ldoktor/microbit-waveshark-joystick-rc-transmitter), [spojitý s kalibrací](move-motor-vysilac-joystick2.jpg)
+* Přijímač 2 motory - [jednoduchý](move-motor-prijimac.jpg), [kompletní](move-motor-prijimac2.jpg), [kompletní-kód](https://github.com/ldoktor/microbit-move-basic-receiver)
+* Vysílač motor a zatáčení - [s joystickem](auto-vysilac.png), [s joystickem a tlacitky](auto-vysilac2.png), [pomocí naklonění](auto-vysilac-naklon.png) ([komunikační protokol](auto-protokol.svg), [mapování hodnot](auto-hodnoty.svg))
+* Přijímač motor a zatáčení - [zakladni](auto-prijimac.png), [s tlacitky](auto-prijimac2.png)
 
 Wonder Building Kit
 -------------------

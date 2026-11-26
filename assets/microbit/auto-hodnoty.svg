@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="160mm" height="108mm" viewBox="0 0 16000 10800" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" stroke-width="28.222" stroke-linejoin="round" xml:space="preserve">
+ <path fill="rgb(255,255,255)" stroke="none" d="M 7980,10789 L -13,10789 -13,-13 15973,-13 15973,10789 7980,10789 Z "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 7441,9393 L 2256,9393 2256,402 12626,402 12626,9393 7441,9393 Z "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 12626,9392 L 2256,9392 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 12626,8107 L 2256,8107 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 12626,6822 L 2256,6822 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 12626,5538 L 2256,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 12626,4254 L 2256,4254 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 12626,2970 L 2256,2970 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 12626,1685 L 2256,1685 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 12626,400 L 2256,400 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2256,5688 L 2256,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2256,5688 L 2256,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 3984,5688 L 3984,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 3984,5688 L 3984,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 5713,5688 L 5713,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 5713,5688 L 5713,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 7441,5688 L 7441,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 7441,5688 L 7441,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 9169,5688 L 9169,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 9169,5688 L 9169,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 10897,5688 L 10897,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 10897,5688 L 10897,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 12626,5688 L 12626,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 12626,5688 L 12626,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2256,5538 L 12626,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,9392 L 2256,9392 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,9392 L 2256,9392 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,8107 L 2256,8107 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,8107 L 2256,8107 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,6822 L 2256,6822 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,6822 L 2256,6822 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,5538 L 2256,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,5538 L 2256,5538 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,4254 L 2256,4254 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,4254 L 2256,4254 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,2970 L 2256,2970 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,2970 L 2256,2970 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,1685 L 2256,1685 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,1685 L 2256,1685 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,401 L 2256,401 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2106,401 L 2256,401 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2256,9392 L 2256,400 "/>
+ <path fill="none" stroke="rgb(255,66,14)" stroke-width="80" stroke-linejoin="round" d="M 2256,1428 L 6672,3098 11096,4768 "/>
+ <path fill="rgb(255,66,14)" stroke="none" d="M 2256,1414 L 2144,1303 2131,1317 2242,1428 2131,1539 2144,1553 2256,1442 2367,1553 2381,1539 2269,1428 2381,1317 2367,1303 2256,1414 Z "/>
+ <path fill="none" stroke="rgb(255,66,14)" stroke-linejoin="round" d="M 2256,1414 L 2144,1303 2131,1317 2242,1428 2131,1539 2144,1553 2256,1442 2367,1553 2381,1539 2269,1428 2381,1317 2367,1303 2256,1414 Z "/>
+ <path fill="rgb(255,66,14)" stroke="none" d="M 6672,3084 L 6561,2973 6547,2987 6658,3098 6547,3209 6561,3223 6672,3112 6783,3223 6797,3209 6686,3098 6797,2987 6783,2973 6672,3084 Z "/>
+ <path fill="none" stroke="rgb(255,66,14)" stroke-linejoin="round" d="M 6672,3084 L 6561,2973 6547,2987 6658,3098 6547,3209 6561,3223 6672,3112 6783,3223 6797,3209 6686,3098 6797,2987 6783,2973 6672,3084 Z "/>
+ <path fill="rgb(255,66,14)" stroke="none" d="M 11096,4754 L 10985,4643 10971,4657 11082,4768 10971,4879 10985,4893 11096,4782 11207,4893 11221,4879 11110,4768 11221,4657 11207,4643 11096,4754 Z "/>
+ <path fill="none" stroke="rgb(255,66,14)" stroke-linejoin="round" d="M 11096,4754 L 10985,4643 10971,4657 11082,4768 10971,4879 10985,4893 11096,4782 11207,4893 11221,4879 11110,4768 11221,4657 11207,4643 11096,4754 Z "/>
+ <path fill="none" stroke="rgb(0,69,134)" stroke-width="80" stroke-linejoin="round" d="M 2256,8107 L 6672,5538 11096,2970 "/>
+ <path fill="rgb(0,69,134)" stroke="none" d="M 2256,8093 L 2144,7982 2131,7996 2242,8107 2131,8218 2144,8232 2256,8121 2367,8232 2381,8218 2269,8107 2381,7996 2367,7982 2256,8093 Z "/>
+ <path fill="none" stroke="rgb(0,69,134)" stroke-linejoin="round" d="M 2256,8093 L 2144,7982 2131,7996 2242,8107 2131,8218 2144,8232 2256,8121 2367,8232 2381,8218 2269,8107 2381,7996 2367,7982 2256,8093 Z "/>
+ <path fill="rgb(0,69,134)" stroke="none" d="M 6672,5524 L 6561,5413 6547,5427 6658,5538 6547,5649 6561,5663 6672,5552 6783,5663 6797,5649 6686,5538 6797,5427 6783,5413 6672,5524 Z "/>
+ <path fill="none" stroke="rgb(0,69,134)" stroke-linejoin="round" d="M 6672,5524 L 6561,5413 6547,5427 6658,5538 6547,5649 6561,5663 6672,5552 6783,5663 6797,5649 6686,5538 6797,5427 6783,5413 6672,5524 Z "/>
+ <path fill="rgb(0,69,134)" stroke="none" d="M 11096,2956 L 10985,2845 10971,2858 11082,2970 10971,3081 10985,3095 11096,2983 11207,3095 11221,3081 11110,2970 11221,2858 11207,2845 11096,2956 Z "/>
+ <path fill="none" stroke="rgb(0,69,134)" stroke-linejoin="round" d="M 11096,2956 L 10985,2845 10971,2858 11082,2970 10971,3081 10985,3095 11096,2983 11207,3095 11221,3081 11110,2970 11221,2858 11207,2845 11096,2956 Z "/>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="2160" y="6106"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="191" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">0</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="3697" y="6106"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="573" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">200</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5426" y="6106"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="573" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">400</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="7154" y="6106"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="573" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">600</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8882" y="6106"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="573" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">800</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="10514" y="6106"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="765" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">1000</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="12243" y="6106"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="765" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">1200</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1318" y="9512"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="688" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">-150</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1318" y="8227"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="688" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">-100</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1509" y="6942"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="497" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">-50</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1815" y="5658"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="191" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">0</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1623" y="4374"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="382" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">50</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1432" y="3090"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="573" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">100</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1432" y="1805"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="573" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">150</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1432" y="521"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="573" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">200</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1969" y="1124"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="573" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">160</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="6480" y="2794"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="382" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">95</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="10904" y="4464"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="382" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">30</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1912" y="7803"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="688" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">-100</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="6576" y="5235"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="191" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">0</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="10809" y="2666"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="573" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">100</tspan></tspan></tspan></text>
+ <path fill="none" stroke="rgb(0,69,134)" stroke-width="80" stroke-linejoin="round" d="M 13445,5138 L 14245,5138 "/>
+ <path fill="rgb(0,69,134)" stroke="none" d="M 13845,5126 L 13751,5033 13739,5044 13833,5138 13739,5232 13751,5244 13845,5150 13938,5244 13950,5232 13856,5138 13950,5044 13938,5033 13845,5126 Z "/>
+ <path fill="none" stroke="rgb(0,69,134)" stroke-linejoin="round" d="M 13845,5126 L 13751,5033 13739,5044 13833,5138 13739,5232 13751,5244 13845,5150 13938,5244 13950,5232 13856,5138 13950,5044 13938,5033 13845,5126 Z "/>
+ <path fill="none" stroke="rgb(255,66,14)" stroke-width="80" stroke-linejoin="round" d="M 13445,5635 L 14245,5635 "/>
+ <path fill="rgb(255,66,14)" stroke="none" d="M 13845,5623 L 13751,5530 13739,5541 13833,5635 13739,5729 13751,5741 13845,5647 13938,5741 13950,5729 13856,5635 13950,5541 13938,5530 13845,5623 Z "/>
+ <path fill="none" stroke="rgb(255,66,14)" stroke-linejoin="round" d="M 13845,5623 L 13751,5530 13739,5541 13833,5635 13739,5729 13751,5741 13845,5647 13938,5741 13950,5729 13856,5635 13950,5541 13938,5530 13845,5623 Z "/>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="14345" y="5258"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="1185" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">rychlost</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="14345" y="5755"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="1300" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">natoceni</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5822" y="10194"><tspan font-family="Liberation Sans, sans-serif" font-size="318px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="2682" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">naklonění joysticku</tspan></tspan></tspan></text>
+ <text class="SVGTextShape" transform="rotate(-90 824 7067)"><tspan class="TextParagraph"><tspan class="TextPosition" x="824" y="7067"><tspan font-family="Liberation Sans, sans-serif" font-size="318px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="4342" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">hodnota předaná servu/motoru</tspan></tspan></tspan></text>
+</svg>
